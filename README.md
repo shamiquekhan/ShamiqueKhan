@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sub>† &nbsp; RESEARCH &nbsp; / &nbsp; ENGINEERING &nbsp; / &nbsp; OPEN SOURCE &nbsp; †</sub>
+  <sub> &nbsp; RESEARCH &nbsp; / &nbsp; ENGINEERING &nbsp; / &nbsp; OPEN SOURCE &nbsp; </sub>
 </p>
 
 <h1 align="center">SHAMIQUE KHAN</h1>
@@ -31,9 +31,9 @@
 
 <p align="center">
   <a href="https://github.com/shamiquekhan">GITHUB</a>
-  &nbsp; † &nbsp;
+  &nbsp; &nbsp;
   <a href="https://www.linkedin.com/in/shamique-khan/">LINKEDIN</a>
-  &nbsp; † &nbsp;
+  &nbsp;  &nbsp;
   <a href="mailto:shamiquekhan18@gmail.com">EMAIL</a>
 </p>
 
@@ -161,9 +161,9 @@
 
 <p align="center">
   <a href="https://github.com/shamiquekhan">GITHUB</a>
-  &nbsp; † &nbsp;
+  &nbsp; &nbsp;
   <a href="https://www.linkedin.com/in/shamique-khan/">LINKEDIN</a>
-  &nbsp; † &nbsp;
+  &nbsp; &nbsp;
   <a href="mailto:shamiquekhan18@gmail.com">EMAIL</a>
 </p>
 
