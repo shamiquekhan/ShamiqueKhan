@@ -8,7 +8,7 @@
 -->
 
 <p align="center">
-  <img src="assets/images/01-top-landscape.png" alt="Shamique Khan — monochrome profile banner" width="100%" />
+  <img src="assets/_ (11).jpeg" alt="Shamique Khan — monochrome profile banner" width="100%" />
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="assets/images/02-square-left.png" alt="Monochrome square artwork — about section" width="100%" />
+      <img src="assets/_ (9).jpeg" alt="Monochrome square artwork — about section" width="100%" />
     </td>
     <td width="70%" valign="middle">
       <h3>Research-minded. Engineering-driven.</h3>
@@ -77,7 +77,7 @@
       <p>Research into the internal behaviour and interpretability of physics-informed neural networks.</p>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="assets/images/03-square-right.png" alt="Monochrome square artwork — selected work" width="100%" />
+      <img src="assets/_ (10).jpeg" alt="Monochrome square artwork — selected work" width="100%" />
     </td>
   </tr>
 </table>
@@ -129,7 +129,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/images/04-middle-landscape.png" alt="Monochrome landscape artwork — visual interlude" width="100%" />
+  <img src="assets/stoic.jpeg" alt="Monochrome landscape artwork — visual interlude" width="100%" />
 </p>
 
 <hr />
@@ -172,10 +172,8 @@
   <p><em>“Make the work undeniable.”</em></p>
 </blockquote>
 
-<p align="center">
-  <img src="assets/images/05-bottom-landscape.png" alt="Monochrome closing artwork" width="100%" />
-</p>
 
 <p align="center">
-  <sub>† &nbsp; BUILT WITH INTENTION. MEASURED BY THE WORK. &nbsp; †</sub>
+  <img src="assets/_ (7) (1).jpeg" alt="Monochrome closing artwork" width="100%" />
 </p>
+
