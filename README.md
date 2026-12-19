@@ -150,7 +150,10 @@
 <h2 align="center">Ⅴ &nbsp; CONTRIBUTION HISTORY</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shamiquekhan&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area_color=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20HISTORY" width="100%" alt="GitHub contribution activity graph" />
+  <img
+    src="https://raw.githubusercontent.com/shamiquekhan/ShamiqueKhan/output/github-contribution-grid-snake.svg"
+    alt="GitHub contribution snake animation"
+  />
 </p>
 
 <p align="center"><sub>Statistics are provided by third-party services and may occasionally be unavailable or rate-limited.</sub></p>
