@@ -25,7 +25,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/shamiquekhan?style=for-the-badge&label=STARS&labelColor=000000&color=000000&logo=github&logoColor=ffffff" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/forks/shamiquekhan?style=for-the-badge&label=FORKS&labelColor=000000&color=000000&logo=github&logoColor=ffffff" alt="GitHub forks" />
+  <img src="https://komarev.com/ghpvc/?username=shamiquekhan&label=PROFILE+VIEWS&color=D71921&style=flat-square"
+    alt="Profile views" />
   <img src="https://img.shields.io/github/followers/shamiquekhan?style=for-the-badge&label=FOLLOWERS&labelColor=000000&color=000000&logo=github&logoColor=ffffff" alt="GitHub followers" />
 </p>
 
